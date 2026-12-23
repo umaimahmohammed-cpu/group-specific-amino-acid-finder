@@ -4,7 +4,7 @@ A browser-based, rule-driven tool for identifying group-exclusive or group-assoc
 
 **Live application:** https://group-specific-amino-acid-finder-one.vercel.app
 
-Developed by **Umaimah Mohammed Hassen** as part of an MSc project in Molecular Biology at the University of Gothenburg (2026).
+Independently developed by Umaimah Mohammed Hassen with AI assistance (2026), to address a practical bioinformatics challenge encountered during her MSc research in Molecular Biology at the University of Gothenburg.
 
 ## What the tool does
 
